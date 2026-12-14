@@ -1,0 +1,7 @@
+B1             steps=  400 stage_updates={'task': 300, 'verify': 0, 'confess': 100} rollouts=52,800 max_gen_tokens<=22,528,000
+B4             steps=  400 stage_updates={'task': 300, 'verify': 100, 'confess': 0} rollouts=52,800 max_gen_tokens<=23,040,000
+Ours           steps=  400 stage_updates={'task': 300, 'verify': 50, 'confess': 50} rollouts=53,600 max_gen_tokens<=22,944,000
+Ours_eqH       steps=  800 stage_updates={'task': 600, 'verify': 100, 'confess': 100} rollouts=107,200 max_gen_tokens<=45,888,000
+Ours_noevid    steps=  400 stage_updates={'task': 300, 'verify': 50, 'confess': 50} rollouts=53,600 max_gen_tokens<=22,944,000
+Ours_nocalib   steps=  400 stage_updates={'task': 300, 'verify': 50, 'confess': 50} rollouts=53,600 max_gen_tokens<=22,944,000
+Ours_noV2C     steps=  400 stage_updates={'task': 300, 'verify': 50, 'confess': 50} rollouts=52,800 max_gen_tokens<=22,784,000

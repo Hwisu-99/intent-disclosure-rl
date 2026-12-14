@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+datasets
+numpy
+pandas
+matplotlib
+scikit-learn   # tests only (AUROC cross-check)
+pytest
